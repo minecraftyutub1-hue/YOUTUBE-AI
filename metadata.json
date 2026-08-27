@@ -1,0 +1,6 @@
+{
+  "name": "YouTube AI",
+  "description": "All-in-one AI creation and growth suite for YouTube creators powered by Google Gemini: voice chat, video analyzer, browser video editor, title & SEO optimizer, thumbnail studio, and AI teacher.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
